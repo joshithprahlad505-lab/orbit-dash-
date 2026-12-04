@@ -138,7 +138,7 @@
       background: rgba(11, 12, 16, 0.96);
       border: 2px solid var(--secondary);
       border-radius: 12px;
-      padding: 20px;
+      padding: 20px 20px 14px 20px;
       box-shadow: 0 0 35px rgba(0, 0, 0, 0.9);
       z-index: 20;
       color: #c5c6c7;
@@ -280,6 +280,20 @@
       color: #ff4c4c;
       border: 1px solid #ff4c4c;
     }
+    .developer-credit {
+      margin-top: 14px;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      font-size: 11px;
+      letter-spacing: 0.4px;
+      color: #8b949e;
+    }
+    .developer-credit span {
+      color: var(--primary);
+      font-weight: 600;
+      transition: color 0.4s ease;
+    }
     .instructions {
       margin-top: 12px;
       font-size: 14px;
@@ -350,6 +364,10 @@
       <div class="modal-actions">
         <button class="btn btn-danger" id="clearScoresBtn">Reset Board</button>
         <button class="btn btn-primary" id="closeSettingsBtn">Resume</button>
+      </div>
+
+      <div class="developer-credit">
+        Developed by <span>Joshith Prahlad Bheemaneni</span>
       </div>
     </div>
 
